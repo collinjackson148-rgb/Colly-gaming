@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b16">
+<meta name="description" content="COLLY GAMING — free browser games, eFootball news, tips and community.">
+<title>COLLY GAMING | Play. Compete. Level Up.</title>
+<style>
+:root{--bg:#080b16;--panel:#11182a;--panel2:#151f35;--blue:#37a7ff;--cyan:#43e0dc;--purple:#9367ff;--text:#f4f7ff;--muted:#a8b3c9;--line:#26344f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#17254a 0,transparent 36%),var(--bg);color:var(--text);font-family:Inter,system-ui,Arial,sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#080b16eF;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:950;letter-spacing:1px;font-size:1.15rem}.brand span{color:var(--cyan)}.links{display:flex;gap:22px;color:var(--muted);font-size:.92rem}.links a:hover{color:var(--cyan)}.menu{display:none;background:transparent;color:white;border:1px solid var(--line);border-radius:10px;padding:8px 11px}
+.hero{padding:76px 0 54px;display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}.eyebrow{color:var(--cyan);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:.75rem}.hero h1{font-size:clamp(2.6rem,7vw,5.3rem);line-height:.98;margin:15px 0}.hero h1 em{font-style:normal;color:var(--cyan)}.hero p{color:var(--muted);font-size:1.08rem;line-height:1.7;max-width:570px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{border:0;border-radius:12px;padding:13px 19px;font-weight:800;background:linear-gradient(100deg,var(--blue),var(--cyan));color:#06111c;box-shadow:0 8px 28px #37a7ff30}.btn.secondary{background:var(--panel2);color:var(--text);border:1px solid var(--line);box-shadow:none}.hero-art{min-height:320px;border:1px solid #31476c;border-radius:28px;background:linear-gradient(145deg,#192e56,#10182d 60%,#241b4d);display:grid;place-items:center;position:relative;overflow:hidden}.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #62d9ff50;border-radius:50%;width:290px;height:290px}.hero-art:after{width:390px;height:390px}.controller{font-size:clamp(7rem,18vw,12rem);filter:drop-shadow(0 15px 24px #0009);z-index:1;animation:float 3s ease-in-out infinite}@keyframes float{50%{transform:translateY(-12px) rotate(-4deg)}}.spark{position:absolute;color:var(--cyan);font-size:1.6rem}.s1{top:18%;left:18%}.s2{right:17%;bottom:20%;color:#b69aff}
+section{padding:42px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:22px}.section-head h2{font-size:clamp(1.6rem,4vw,2.25rem);margin:6px 0}.section-head p{margin:0;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:20px;transition:.2s}.card:hover{transform:translateY(-4px);border-color:#398acb}.game-icon{height:112px;border-radius:13px;background:linear-gradient(135deg,#1b4772,#28204e);display:grid;place-items:center;font-size:3.5rem;margin-bottom:16px}.card h3{margin:4px 0 8px}.card p{color:var(--muted);line-height:1.55;font-size:.92rem}.tag{display:inline-block;color:var(--cyan);font-size:.72rem;font-weight:800;letter-spacing:1px;text-transform:uppercase}.play{margin-top:10px;width:100%;border:1px solid #3b628a;background:#17365a;color:#eaf7ff;padding:11px;border-radius:10px;font-weight:800}.play:hover{background:#205083}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:18px}.feature .card{padding:25px}.feature h3{font-size:1.35rem}.efootball{background:linear-gradient(130deg,#122e42,#161c39)}.mini-list{padding-left:19px;color:var(--muted);line-height:1.9}.notice{border:1px solid #31536b;background:#102238;padding:15px 17px;border-radius:13px;color:#c9e9ff;font-size:.9rem;line-height:1.55}
+.modal{display:none;position:fixed;inset:0;background:#02040bdc;z-index:30;padding:18px;overflow:auto;align-items:center;justify-content:center}.modal.show{display:flex}.modal-box{width:min(560px,100%);background:#10192b;border:1px solid #344665;border-radius:20px;padding:22px;position:relative}.close{position:absolute;right:16px;top:12px;background:transparent;color:white;border:0;font-size:1.6rem}.game-area{margin-top:16px;background:#080e1c;border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center;min-height:190px}.game-area button{margin:5px}.big-number{font-size:2rem;font-weight:900;color:var(--cyan)}.board{display:grid;grid-template-columns:repeat(3,80px);justify-content:center;gap:7px;margin:15px auto}.cell{height:80px;background:#182641;border:1px solid #385074;border-radius:10px;color:white;font-size:2rem;font-weight:900}.memory-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:340px;margin:16px auto}.memory-cell{height:65px;border:1px solid #385074;border-radius:10px;background:#182641;color:white;font-size:1.5rem}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.88rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){.links{display:none;position:absolute;top:72px;left:0;right:0;padding:18px 4%;background:#0b1020;border-bottom:1px solid var(--line);flex-direction:column}.links.open{display:flex}.menu{display:block}.hero{padding:52px 0 30px;grid-template-columns:1fr}.hero-art{min-height:230px}.grid{grid-template-columns:1fr 1fr}.feature{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.nav{height:64px}.links{top:64px}.hero h1{font-size:3rem}.game-area{padding:12px}.board{grid-template-columns:repeat(3,70px)}.cell{height:70px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home">COLLY <span>GAMING</span></a>
+<nav class="links" id="navLinks"><a href="#games">Free Games</a><a href="#efootball">eFootball</a><a href="#community">Community</a></nav>
+<button class="menu" id="menuBtn" aria-label="Open navigation">☰</button>
+</div></header>
+<main id="home">
+<div class="wrap hero">
+<div><div class="eyebrow">Your game zone starts here</div><h1>PLAY MORE.<br><em>LEVEL UP.</em></h1><p>Welcome to COLLY GAMING — your home for free browser games, eFootball tips and gaming updates. No downloads needed for the mini-games.</p><div class="actions"><a class="btn" href="#games">▶ Play free games</a><a class="btn secondary" href="#efootball">Explore eFootball</a></div></div>
+<div class="hero-art" aria-label="Game controller illustration"><span class="spark s1">✦</span><span class="controller">🎮</span><span class="spark s2">✧</span></div>
+</div>
+<section id="games"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">Instant play</div><h2>Free mini-games</h2><p>Tap a game and start playing right here.</p></div></div>
+<div class="grid">
+<article class="card"><div class="game-icon">⭕</div><span class="tag">Strategy</span><h3>Tic-Tac-Toe</h3><p>Challenge a friend on the same device. Get three marks in a row to win.</p><button class="play" data-game="tic">Play now</button></article>
+<article class="card"><div class="game-icon">🧠</div><span class="tag">Memory</span><h3>Memory Match</h3><p>Flip the cards and find all matching pairs. Try to use as few moves as possible.</p><button class="play" data-game="memory">Play now</button></article>
+<article class="card"><div class="game-icon">🎯</div><span class="tag">Quick challenge</span><h3>Click the Target</h3><p>Hit the moving target as many times as you can before the timer ends.</p><button class="play" data-game="target">Play now</button></article>
+</div>
+</div></section>
+<section id="efootball"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">Football gaming hub</div><h2>eFootball zone</h2><p>Make your next match smarter.</p></div></div>
+<div class="feature">
+<div class="card efootball"><div class="game-icon">⚽</div><span class="tag">Tips & guides</span><h3>Build your game plan</h3><p>Explore ideas for formations, player roles, passing and defending. Adapt your setup to the players you have.</p><ul class="mini-list"><li>Try a formation that fits your squad.</li><li>Balance attack and defence.</li><li>Practise passing and player switching.</li></ul></div>
+<div class="card"><span class="tag">Community updates</span><h3>eFootball news board</h3><p>Use this space to publish your own match updates, tournament announcements and gameplay tips.</p><div class="notice">COLLY GAMING is an independent fan website and is not affiliated with or endorsed by KONAMI. eFootball is a trademark of its respective owner.</div><p><a class="btn secondary" href="#community">Visit community area</a></p></div>
+</div>
+</div></section>
+<section id="community"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">Connect & compete</div><h2>Gaming community</h2><p>A place to grow your gaming community.</p></div></div>
+<div class="feature">
+<div class="card"><h3>🏆 Tournaments</h3><p>Announce friendly competitions, share rules and post results. Add your tournament details when you are ready.</p></div>
+<div class="card"><h3>💬 Player corner</h3><p>Share gaming tips, challenge friends and celebrate great matches. Community posting and accounts can be added in a future connected version.</p></div>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> COLLY GAMING</span><span>Play fair • Have fun • Keep levelling up</span></div></footer>
+<div class="modal" id="gameModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-box"><button class="close" id="closeModal" aria-label="Close">×</button><h2 id="modalTitle">Game</h2><div id="gameArea" class="game-area"></div></div></div>
+<script>
+const $=s=>document.querySelector(s);
+$('#year').textContent=new Date().getFullYear();
+$('#menuBtn').addEventListener('click',()=>$('#navLinks').classList.toggle('open'));
+document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>$('#navLinks').classList.remove('open')));
+const modal=$('#gameModal'), area=$('#gameArea'), title=$('#modalTitle');
+let cleanup=()=>{};
+function openGame(name){cleanup();modal.classList.add('show');if(name==='tic')tic();if(name==='memory')memory();if(name==='target')target();}
+function closeGame(){cleanup();modal.classList.remove('show');area.innerHTML='';}
+$('#closeModal').onclick=closeGame;modal.addEventListener('click',e=>{if(e.target===modal)closeGame()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeGame()});
+document.querySelectorAll('[data-game]').forEach(b=>b.addEventListener('click',()=>openGame(b.dataset.game)));
+function tic(){
+ title.textContent='Tic-Tac-Toe';let board=Array(9).fill(''),turn='X',done=false;
+ area.innerHTML='<p id="ticStatus">Player X starts</p><div class="board" id="ticBoard"></div><button class="btn secondary" id="ticReset">Restart</button>';
+ const b=$('#ticBoard');function draw(){b.innerHTML='';board.forEach((v,i)=>{let x=document.createElement('button');x.className='cell';x.textContent=v;x.onclick=()=>move(i);b.append(x)});}
+ function move(i){if(board[i]||done)return;board[i]=turn;let wins=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];let win=wins.some(w=>w.every(n=>board[n]===turn));if(win){done=true;$('#ticStatus').textContent='Player '+turn+' wins! 🎉'}else if(board.every(Boolean)){done=true;$('#ticStatus').textContent="It's a draw!"}else{turn=turn==='X'?'O':'X';$('#ticStatus').textContent='Player '+turn+' turn'}draw();}
+ $('#ticReset').onclick=()=>{board=Array(9).fill('');turn='X';done=false;$('#ticStatus').textContent='Player X starts';draw()};draw();
+}
+function memory(){
+ title.textContent='Memory Match';let icons=['🎮','⚽','🏆','🚀','🎧','👾','⭐','🔥'];let deck=[...icons,...icons].sort(()=>Math.random()-.5),open=[],matched=0,moves=0,locked=false;
+ area.innerHTML='<p>Moves: <b id="moves">0</b> · Pairs: <b id="pairs">0/8</b></p><div class="memory-grid" id="memoryGrid"></div><button class="btn secondary" id="memReset">Shuffle & restart</button>';
+ const g=$('#memoryGrid');function draw(){g.innerHTML='';deck.forEach((v,i)=>{let b=document.createElement('button');b.className='memory-cell';b.textContent=(open.includes(i)||deck[i]===null)?(deck[i]||'✓'):'?';b.disabled=deck[i]===null||open.includes(i);b.onclick=()=>flip(i);g.append(b)});}
+ function flip(i){if(locked||open.includes(i)||deck[i]===null)return;open.push(i);draw();if(open.length===2){moves++;$('#moves').textContent=moves;if(deck[open[0]]===deck[open[1]]){deck[open[0]]=deck[open[1]]=null;matched++;$('#pairs').textContent=matched+'/8';open=[];draw();if(matched===8)$('#pairs').textContent='Complete! 🎉'}else{locked=true;let pair=[...open];let t=setTimeout(()=>{open=[];locked=false;draw()},750);cleanup=()=>clearTimeout(t);}}}
+ $('#memReset').onclick=()=>{cleanup();memory()};draw();
+}
+function target(){
+ title.textContent='Click the Target';let score=0,time=15,active=true,timer;
+ area.innerHTML='<p>Score: <b id="score" class="big-number">0</b> · Time: <b id="time">15</b>s</p><div id="targetZone" style="height:130px;position:relative;background:#101b30;border-radius:12px;overflow:hidden"></div><p id="targetMsg">Tap the target as fast as you can!</p><button class="btn secondary" id="targetStart">Start / Restart</button>';
+ const zone=$('#targetZone');function spawn(){zone.innerHTML='';let b=document.createElement('button');b.textContent='🎯';b.style.cssText=`position:absolute;left:${5+Math.random()*78}%;top:${5+Math.random()*55}%;font-size:2rem;background:transparent;border:0`;b.onclick=()=>{if(!active)return;score++;$('#score').textContent=score;spawn()};zone.append(b)}
+ function start(){clearInterval(timer);score=0;time=15;active=true;$('#score').textContent=0;$('#time').textContent=15;$('#targetMsg').textContent='Go!';spawn();timer=setInterval(()=>{time--;$('#time').textContent=time;if(time<=0){clearInterval(timer);active=false;zone.innerHTML='';$('#targetMsg').textContent='Time up! You scored '+score+'. Try again!'}},1000)}
+ $('#targetStart').onclick=start;cleanup=()=>{clearInterval(timer);active=false};
+}
+</script>
+</body>
+</html>
